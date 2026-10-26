@@ -280,3 +280,7 @@ Issues and pull requests are welcome. High-value contributions:
 </sub>
 
 </div>
+
+---
+
+Built and maintained by CiterLabs (citerlabs.com), the development and open-source firm of ANVEAI.
